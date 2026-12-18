@@ -15,7 +15,7 @@ I work on network and system security, with a focus on **boundary security archi
 - Endpoint security & vulnerability management
 - Raspberry Pi / RF / wireless security labs
 
-<p align="center"><img src="assets/stats.svg?v=2026-12" alt="Public GitHub stats" width="100%"></p>
+<p align="center"><img src="assets/stats-2026-12.svg" alt="Public GitHub stats" width="100%"></p>
 
 ### 🛠️ Projects
 | Project | What it does |
