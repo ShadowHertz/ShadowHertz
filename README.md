@@ -20,9 +20,9 @@ I work on network and system security, with a focus on **boundary security archi
 ### 🛠️ Projects
 | Project | What it does |
 |---|---|
-| [**TIDY//OS**](https://github.com/ShadowHertz/tidy-os) | Python utility that sorts files and labels Gmail automatically |
+| [**TIDY//OS**](https://github.com/ShadowHertz/tidy-os) | Neon desktop control panel that sorts files, flags junk and labels Gmail, with preview, undo and least-privilege OAuth. It never deletes anything |
 | [**Signal Mesh**](https://github.com/ShadowHertz/sec-wallpapers) | Interactive particle-network desktop wallpaper with a live clock, for Lively / Wallpaper Engine |
-| [**Sentinel**](https://github.com/ShadowHertz/sentinel) *(in development)* | Raspberry Pi 4 cyberdeck for RF/wireless scanning, with a hardened Linux and SSH setup |
+| [**Sentinel**](https://github.com/ShadowHertz/sentinel) *(in development)* | Handheld Raspberry Pi 4 RF scanner: passive Wi-Fi/Bluetooth recon via Kismet, Flipper-style touch UI, encrypted capture vault and follower detection |
 
 ### 📜 Certifications
 ![Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square)
